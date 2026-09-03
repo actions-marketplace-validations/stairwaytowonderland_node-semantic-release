@@ -15,12 +15,24 @@ inputs:
   build-only:
     description: Run the build step but skip the release step (for testing).
     required: false
+  build-task:
+    description: >
+      The npm script to run for the build step (e.g. "build" or "build:prod").
+      If not specified, the default "build" script will be used.
+    required: false
+    default: 'build'
   dry-run:
     description: Run semantic-release in dry-run mode (for testing).
     required: false
   typecheck:
     description: Run typechecking but skip the release step (for testing).
     required: false
+  typecheck-task:
+    description: >
+      The npm script to run for the typechecking step (e.g. "typecheck" or "typecheck:strict").
+      If not specified, the default "typecheck" script will be used.
+    required: false
+    default: 'typecheck'
   changelog-file:
     description: Path to the generated changelog file to commit when using manual-tag mode.
     required: false
@@ -62,6 +74,10 @@ inputs:
     description: The git tag or ref to use for publish.
     required: false
     default: ${{ github.ref_name }}
+  # ref:
+  #   description: The git tag or ref to use for publish.
+  #   required: false
+  #   default: ${{ github.ref_name }}
 
 outputs:
   new-release-published:
@@ -152,12 +168,23 @@ runs:
     - name: Build
       if: inputs.publish != 'true'
       shell: bash
-      run: npm run build
+      env:
+        BUILD_TASK: ${{ inputs.build-task || 'build' }}
+      run: npm run $BUILD_TASK
 
     - name: Type check
       if: inputs.publish != 'true' && inputs.typecheck == 'true'
       shell: bash
-      run: npm run typecheck
+      env:
+        TYPECHECK_TASK: ${{ inputs.typecheck-task }}
+      run: |
+        if [ -n "$TYPECHECK_TASK" ]; then
+          echo "::notice::Running type checking with npm script '$TYPECHECK_TASK'."
+          npm run $TYPECHECK_TASK
+        else
+          echo "::notice::Running type checking with direct command 'npx tsc --noEmit'."
+          npx tsc --noEmit
+        fi
 
     - name: Check 'semantic-release-export-data' plugin
       if: inputs.publish != 'true' && inputs.build-only != 'true'
@@ -172,8 +199,13 @@ runs:
       if: inputs.publish != 'true' && inputs.build-only != 'true'
       id: release
       shell: bash
+      # run: |
+      #   # Force Git remote to point to the caller repository using the input token
+      #   git remote set-url origin https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
+      #   npx semantic-release ${DRY_RUN_FLAG}
       run: npx semantic-release ${DRY_RUN_FLAG}
       env:
+        # GH_TOKEN: ${{ inputs.github-token }}
         GITHUB_TOKEN: ${{ inputs.github-token }}
         DRY_RUN_FLAG: ${{ inputs.manual-tag == 'true' || inputs.dry-run == 'true' && '--dry-run' || '' }}
 
@@ -238,10 +270,14 @@ runs:
         git config --global commit.cleanup verbatim
         git config --global user.name "$COMMIT_AUTHOR"
         git config --global user.email "$COMMIT_EMAIL"
+
         # git config --global user.name "github-actions[bot]"
         # git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
         # git config --global user.name "semantic-release-bot"
         # git config --global user.email "semantic-release-bot@martynus.net"
+
+        # git config --global commit.gpgsign true
+        # git config --global tag.gpgsign true
 
         git config --global core.excludesfile "$EXCLUDE_FILE"
         echo "$NOTES_FILE" >> "$EXCLUDE_FILE"
@@ -355,7 +391,9 @@ runs:
       if: inputs.publish == 'true' && inputs.notes-b64 == ''
       id: parse
       shell: bash
-      run: git tag -l --format='%(contents)' "$TAG" > release-notes.md
+      # run: git tag -l --format='%(contents)' "$TAG" > release-notes.md
+      # https://stackoverflow.com/questions/79780064/how-to-show-contents-of-annotated-tag-without-the-signature
+      run: git tag --list --format=$'%(subject)%(if)%(contents:body)%(then)\n\n%(contents:body)%(end)' "$TAG" > release-notes.md
       env:
         TAG: ${{ steps.verify.outputs.tag }}
 

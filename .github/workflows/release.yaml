@@ -24,6 +24,22 @@ on:
       github-token:
         description: 'GitHub Personal Access Token with repo scope for creating releases.'
         required: false
+    outputs:
+      new-version-released:
+        description: 'Whether a new release was published.'
+        value: ${{ jobs.release.outputs.new-version-released }}
+      new-release-version:
+        description: 'The version of the new release.'
+        value: ${{ jobs.release.outputs.new-release-version }}
+      new-release-git-tag:
+        description: 'The git tag of the new release.'
+        value: ${{ jobs.release.outputs.new-release-git-tag }}
+      new-release-notes:
+        description: 'The release notes of the new release.'
+        value: ${{ jobs.release.outputs.new-release-notes }}
+      new-release-notes-base64:
+        description: 'The base64-encoded release notes of the new release.'
+        value: ${{ jobs.release.outputs.new-release-notes-base64 }}
 
 jobs:
   release:
@@ -37,7 +53,7 @@ jobs:
       pull-requests: write
 
     outputs:
-      new-release-published: ${{ steps.release.outputs.new-release-published }}
+      new-version-released: ${{ steps.release.outputs.new-version-released }}
       new-release-version: ${{ steps.release.outputs.new-release-version }}
       new-release-git-tag: ${{ steps.release.outputs.new-release-git-tag }}
       new-release-notes: ${{ steps.release.outputs.new-release-notes }}
@@ -49,33 +65,68 @@ jobs:
         run: |
           echo "is-dispatch-workflow=$IS_DISPATCH_WORKFLOW" >> "$GITHUB_OUTPUT"
         env:
-          IS_DISPATCH_WORKFLOW: ${{ secrets.github-token != secrets.GITHUB_TOKEN && inputs.dispatch-workflow != '' }}
+          IS_DISPATCH_WORKFLOW: ${{ inputs.dispatch-workflow != '' }}
 
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           persist-credentials: false
-          # token: ${{ secrets.github-token || secrets.GITHUB_TOKEN }}
-          # ref: ${{ github.sha }}
+
+      - name: Resolve auth strategy
+        id: resolve-auth
+        shell: bash
+        run: |
+          has_token=false
+          if [ -n "$INPUT_GITHUB_TOKEN" ]; then
+            has_token=true
+          fi
+          echo "has-token=$has_token" >> "$GITHUB_OUTPUT"
+          echo "::debug::has-token=$has_token"
+
+          can_generate_app_token=false
+          if [ -n "$APP_PRIVATE_KEY" ] && [ -n "$APP_CLIENT_ID" ]; then
+            can_generate_app_token=true
+          fi
+          echo "can-generate-app-token=$can_generate_app_token" >> "$GITHUB_OUTPUT"
+          echo "::debug::can-generate-app-token=$can_generate_app_token"
+
+          generate_app_token=false
+          if ! $has_token && $can_generate_app_token; then
+            generate_app_token=true
+          fi
+          echo "generate-app-token=$generate_app_token" >> "$GITHUB_OUTPUT"
+          echo "::debug::generate-app-token=$generate_app_token"
+        env:
+          INPUT_GITHUB_TOKEN: ${{ secrets.github-token }}
+          APP_PRIVATE_KEY: ${{ secrets.ORG_REPO_USER_PRIVATE_KEY }}
+          APP_CLIENT_ID: ${{ vars.ORG_REPO_USER_APP_ID }}
+
+      - name: Generate GitHub App Token
+        id: generate-token
+        if: steps.resolve-auth.outputs.generate-app-token == 'true'
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.ORG_REPO_USER_APP_ID }}
+          private-key: ${{ secrets.ORG_REPO_USER_PRIVATE_KEY }}
 
       - name: Semantic release
         id: release
         uses: ./
         with:
-          github-token: ${{ secrets.GH_PAT_CREATE_RELEASE }}
+          github-token: ${{ steps.resolve-auth.outputs.generate-app-token == 'true' && steps.generate-token.outputs.token || secrets.github-token }}
           changelog-file: ${{ inputs.changelog-file }}
           additional-assets-json: ${{ inputs.additional-assets-json }}
 
       - name: Release failed
-        if: steps.release.outputs.new-release-published != 'true' && inputs.fail-on-no-release
+        if: steps.release.outputs.new-version-released != 'true' && inputs.fail-on-no-release
         uses: actions/github-script@v9
         with:
           script: |
             core.setFailed('Release failed')
 
       - name: Dispatch Publish workflow
-        if: steps.release.outputs.new-release-published == 'true' && steps.vars.outputs.is-dispatch-workflow == 'true'
+        if: steps.release.outputs.new-version-released == 'true' && steps.vars.outputs.is-dispatch-workflow == 'true'
         uses: stairwaytowonderland/simple-workflow-dispatch@main
         with:
           workflow: ${{ inputs.dispatch-workflow }}

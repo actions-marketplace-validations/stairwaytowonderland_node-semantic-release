@@ -2,13 +2,6 @@
 	"branches": ["main"],
 	"tagFormat": "v${version}",
 	"plugins": [
-		"semantic-release-export-data",
-		[
-			"@semantic-release/changelog",
-			{
-				"changelogFile": "CHANGELOG.md"
-			}
-		],
 		[
 			"@semantic-release/commit-analyzer",
 			{
@@ -17,6 +10,11 @@
 					{
 						"type": "docs",
 						"scope": "README",
+						"release": "patch"
+					},
+					{
+						"type": "chore",
+						"scope": "deps",
 						"release": "patch"
 					},
 					{
@@ -74,7 +72,13 @@
 						},
 						{
 							"type": "chore",
-							"section": "🔧 Chores"
+							"scope": "release",
+							"hidden": true
+						},
+						{
+							"type": "chore",
+							"section": "🔧 Chores",
+							"hidden": false
 						},
 						{
 							"type": "style",
@@ -89,10 +93,17 @@
 			}
 		],
 		[
+			"@semantic-release/changelog",
+			{
+				"changelogFile": "CHANGELOG.md"
+			}
+		],
+		[
 			"@semantic-release/npm",
 			{
 				"npmPublish": false
 			}
-		]
+		],
+		"semantic-release-export-data"
 	]
 }

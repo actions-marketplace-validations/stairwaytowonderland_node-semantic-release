@@ -1,3 +1,289 @@
+## [1.202.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.201.0...v1.202.0) (2026-07-21)
+
+### ✨ Features
+
+* update LICENSE ([c556b9e](https://github.com/stairwaytowonderland/node-semantic-release/commit/c556b9e38d3a22a673d57ab6bfce8718034fd358))
+
+## [1.201.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.200.0...v1.201.0) (2026-07-21)
+
+### ✨ Features
+
+* update LICENSE ([571c0fe](https://github.com/stairwaytowonderland/node-semantic-release/commit/571c0fe16d795ce2f0031bbe26028df08335ec23))
+
+## [1.200.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.199.0...v1.200.0) (2026-07-19)
+
+### ✨ Features
+
+* update releaserc files ([bf9b62f](https://github.com/stairwaytowonderland/node-semantic-release/commit/bf9b62f53e71aa048e33b70286892229d84ed38f))
+
+## [1.199.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.198.0...v1.199.0) (2026-07-19)
+
+### ✨ Features
+
+* update releaserc files ([96296eb](https://github.com/stairwaytowonderland/node-semantic-release/commit/96296eb0aa71cc4a8690212a76a36b3c6017ab87))
+
+## [1.198.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.197.0...v1.198.0) (2026-07-19)
+
+### ✨ Features
+
+* comment out gpgsign ([ed78977](https://github.com/stairwaytowonderland/node-semantic-release/commit/ed78977a32cc557fb7ba1bd2304bf2a5b05584eb))
+
+## [1.197.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.196.0...v1.197.0) (2026-07-19)
+
+### ✨ Features
+
+* listing tags without showing signature ([da9511e](https://github.com/stairwaytowonderland/node-semantic-release/commit/da9511eab5897f5cf512c891655fc49ded7f5116))
+
+### 🔧 Chores
+
+* update reuseable workflow references ([7f8881e](https://github.com/stairwaytowonderland/node-semantic-release/commit/7f8881e137a39cbc74caa4bad336d4b9f05b6245))
+
+## [1.196.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.195.0...v1.196.0) (2026-07-08)
+
+### ✨ Features
+
+* update releaserc template ([cb59cf4](https://github.com/stairwaytowonderland/node-semantic-release/commit/cb59cf4cab0a5580eef5ea7c24926d7faacba259))
+
+## [1.195.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.194.0...v1.195.0) (2026-07-06)
+
+### ✨ Features
+
+* updates ([16fcf9d](https://github.com/stairwaytowonderland/node-semantic-release/commit/16fcf9dbe0cf9f974773c6343e4ae930a679bc14))
+
+## [1.194.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.193.0...v1.194.0) (2026-07-06)
+
+### ✨ Features
+
+* updates ([db45f62](https://github.com/stairwaytowonderland/node-semantic-release/commit/db45f62d4511f2815de0eca034f50a89b7d4e24a))
+* updates ([23f8b91](https://github.com/stairwaytowonderland/node-semantic-release/commit/23f8b915482f930cc86cbbb9ef272b906b3ed661))
+
+## [1.193.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.192.0...v1.193.0) (2026-07-03)
+
+### ✨ Features
+
+* remove is-first-release-tag ([f210a51](https://github.com/stairwaytowonderland/node-semantic-release/commit/f210a51d58961f446565736f7bfcfd3d8f18a882))
+
+## [1.192.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.191.0...v1.192.0) (2026-07-02)
+
+### ✨ Features
+
+* is-first-release-tag ([14334a5](https://github.com/stairwaytowonderland/node-semantic-release/commit/14334a53ab9860c53fa1aa920b786e1963f40a85))
+
+## [1.191.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.190.0...v1.191.0) (2026-07-02)
+
+### ✨ Features
+
+* updates ([1924cb0](https://github.com/stairwaytowonderland/node-semantic-release/commit/1924cb0296a11c3e737c41b85f7c530e85d6118c))
+
+## [1.190.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.189.1...v1.190.0) (2026-07-02)
+
+### ✨ Features
+
+* adding outputs to release workflow ([e9c9a5b](https://github.com/stairwaytowonderland/node-semantic-release/commit/e9c9a5b75e1d32c8be29d37bf8402cca775a42f4))
+
+## [1.189.1](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.189.0...v1.189.1) (2026-06-30)
+
+### 🔧 Chores
+
+* **deps:** bump actions/checkout from 6 to 7 in /.github/workflows in the github-actions group across 1 directory ([#6](https://github.com/stairwaytowonderland/node-semantic-release/issues/6)) ([ce7dcca](https://github.com/stairwaytowonderland/node-semantic-release/commit/ce7dcca3e8035ed88c32c0f8e05be1d539c19b15))
+* update dependabot ([5ceaa87](https://github.com/stairwaytowonderland/node-semantic-release/commit/5ceaa87aaaff501ee9db9966e52aac60e47ae7c0))
+* update dependabot ([a0842f2](https://github.com/stairwaytowonderland/node-semantic-release/commit/a0842f274740fdd5f78c0f9c7f9595d88f778822))
+
+## [1.189.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.188.0...v1.189.0) (2026-06-30)
+
+### ✨ Features
+
+* update workflows ([58338f0](https://github.com/stairwaytowonderland/node-semantic-release/commit/58338f031d95859880961f73ba95b2f20ac0eb6e))
+
+## [1.188.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.187.0...v1.188.0) (2026-06-29)
+
+### ✨ Features
+
+* update action ([cee4373](https://github.com/stairwaytowonderland/node-semantic-release/commit/cee4373ca7cdb7890958dd65d81916b117bfd75a))
+
+### 🔧 Chores
+
+* updates ([b2c89b4](https://github.com/stairwaytowonderland/node-semantic-release/commit/b2c89b4d2dc5e1c20a6265ef2ed0065e4f3578ae))
+* updates ([7292c61](https://github.com/stairwaytowonderland/node-semantic-release/commit/7292c61f480f94ac5bf028df3268bf699b079ea9))
+* updates ([051b757](https://github.com/stairwaytowonderland/node-semantic-release/commit/051b75736db32675e6f53ff31f603abea8554937))
+* updates ([ef70f43](https://github.com/stairwaytowonderland/node-semantic-release/commit/ef70f436c54fdddb3d30547e63b802a574aa73f1))
+* updates ([719e463](https://github.com/stairwaytowonderland/node-semantic-release/commit/719e463a45713ac3ae779c42cb25c941d215372b))
+* updates ([4d74318](https://github.com/stairwaytowonderland/node-semantic-release/commit/4d7431852de6550cb98b24ab6cef606788846cd4))
+* updates ([0f4bddd](https://github.com/stairwaytowonderland/node-semantic-release/commit/0f4bdddf237e88243ab48a60c9956d349264627d))
+
+## [1.187.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.186.1...v1.187.0) (2026-06-28)
+
+### ✨ Features
+
+* update template ([8165d8e](https://github.com/stairwaytowonderland/node-semantic-release/commit/8165d8e6ae2e5d93ee6ad54c33a329504b90100f))
+
+### 🔧 Chores
+
+* update packages ([b172397](https://github.com/stairwaytowonderland/node-semantic-release/commit/b172397aa19cd6ab63710b78ec065ae3c921c13b))
+* update packages ([2916672](https://github.com/stairwaytowonderland/node-semantic-release/commit/2916672cc5746d0a7ba8d7552f3a10b2326b20aa))
+* update packages ([11427a5](https://github.com/stairwaytowonderland/node-semantic-release/commit/11427a5ffae477224b3df288f93810d2c8362ea1))
+
+## [1.186.1](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.186.0...v1.186.1) (2026-06-28)
+
+### 🔧 Chores
+
+* **deps:** test patch ([38bc5b8](https://github.com/stairwaytowonderland/node-semantic-release/commit/38bc5b874d12c608b5f20938269911a5ad052a33))
+
+## [1.186.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.185.0...v1.186.0) (2026-06-28)
+
+### ✨ Features
+
+* updates ([eb2e10f](https://github.com/stairwaytowonderland/node-semantic-release/commit/eb2e10f9d126043916a79846a9744c7814d0a8b3))
+
+### 🔧 Chores
+
+* **deps:** bump undici from 6.26.0 to 7.28.0 ([#5](https://github.com/stairwaytowonderland/node-semantic-release/issues/5)) ([fb2a323](https://github.com/stairwaytowonderland/node-semantic-release/commit/fb2a32334963e83c5709a6225cf7bb64b6d81e78))
+
+## [1.185.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.184.0...v1.185.0) (2026-06-28)
+
+### ✨ Features
+
+* updates ([43a2e4f](https://github.com/stairwaytowonderland/node-semantic-release/commit/43a2e4f3d6bd8738c8b5bbc94b98ffbd0dbd6138))
+
+### 🔧 Chores
+
+* update dependabot ([bfb95b0](https://github.com/stairwaytowonderland/node-semantic-release/commit/bfb95b0a1f572bdf22cf89dd8cf7635d269c7812))
+* update dependabot ([d1d5f00](https://github.com/stairwaytowonderland/node-semantic-release/commit/d1d5f00227f9ed0230799304425c88d73a17a457))
+* update dependabot ([81c0fd2](https://github.com/stairwaytowonderland/node-semantic-release/commit/81c0fd23b3427dc25d72ce59ca1e62dd58432acb))
+
+## [1.184.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.183.0...v1.184.0) (2026-06-28)
+
+### ✨ Features
+
+* update packae.json ([a257598](https://github.com/stairwaytowonderland/node-semantic-release/commit/a257598493c408cf42933ff8ff17beb8fbd376ce))
+
+### 🔧 Chores
+
+* update dependabot ([ebb3297](https://github.com/stairwaytowonderland/node-semantic-release/commit/ebb3297d8a893fcc1ef8fe80b5078e95fd99aebb))
+* update dependabot and editorconfig ([4a769a8](https://github.com/stairwaytowonderland/node-semantic-release/commit/4a769a8540c4e46220e3e6527ce272d3a1a2f980))
+
+## [1.183.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.182.0...v1.183.0) (2026-06-26)
+
+### ✨ Features
+
+* updates ([10dc926](https://github.com/stairwaytowonderland/node-semantic-release/commit/10dc9265241150cffff0a072bacd9fdd724a6b86))
+
+### 🔧 Chores
+
+* **deps:** bump actions/checkout from 6 to 7 in /.github/workflows in the github-actions group across 1 directory ([#4](https://github.com/stairwaytowonderland/node-semantic-release/issues/4)) ([eeccc3a](https://github.com/stairwaytowonderland/node-semantic-release/commit/eeccc3ad2587b11281e788882532fc97273b2db6))
+* updates ([b8cd073](https://github.com/stairwaytowonderland/node-semantic-release/commit/b8cd073cd89b57b7a4c710093d48f3162184edf1))
+* updates ([6c37b10](https://github.com/stairwaytowonderland/node-semantic-release/commit/6c37b1092f5908d82e77ac1575c320c94c8f8b50))
+* updates ([ffcc721](https://github.com/stairwaytowonderland/node-semantic-release/commit/ffcc721be7faaf42ded1956e638d13d22ede3e64))
+* updates ([e378532](https://github.com/stairwaytowonderland/node-semantic-release/commit/e378532197eb38d158443309627c8bd5ca29b89f))
+* updates ([20a0845](https://github.com/stairwaytowonderland/node-semantic-release/commit/20a08457a8d5d1aa3406d0d0f06901c90eae1383))
+* updates ([602a50e](https://github.com/stairwaytowonderland/node-semantic-release/commit/602a50e7e99100c45eed1d20a4079d98d59b6cbf))
+* updates ([a042880](https://github.com/stairwaytowonderland/node-semantic-release/commit/a042880ffc3e7c699cc77c470984e5b6fe375523))
+* updates ([5ec2779](https://github.com/stairwaytowonderland/node-semantic-release/commit/5ec277913cfa4359dbd771bc860a5d2cb3c3a6b7))
+* updates ([ee532d9](https://github.com/stairwaytowonderland/node-semantic-release/commit/ee532d9dbc0ceef88ec55748e998af031a87c4c7))
+* updates ([4ebbc90](https://github.com/stairwaytowonderland/node-semantic-release/commit/4ebbc90b2575d41e8713e490459ff8dde0a474c7))
+* updates ([76645a6](https://github.com/stairwaytowonderland/node-semantic-release/commit/76645a608acc570865487ac74c5615458a1e88c4))
+* updates ([7cca4cc](https://github.com/stairwaytowonderland/node-semantic-release/commit/7cca4cc022f175232796e82150dd9d10a7c94ad6))
+* updates ([32ae0c6](https://github.com/stairwaytowonderland/node-semantic-release/commit/32ae0c65ad7f1d33303d6f5b13bbe228f96b30b0))
+* updates ([2bb15c3](https://github.com/stairwaytowonderland/node-semantic-release/commit/2bb15c3871047cdefd4c5a9d071b9941dd817285))
+* updates ([0d93706](https://github.com/stairwaytowonderland/node-semantic-release/commit/0d93706bedd91a3f93f20eb59f4ba9d1b13a815b))
+* updates ([5cac203](https://github.com/stairwaytowonderland/node-semantic-release/commit/5cac2038cd7354185ab23ec79db950ba406817e5))
+* updates ([c7f2d7a](https://github.com/stairwaytowonderland/node-semantic-release/commit/c7f2d7a8b2276f64dc4e71012ab457246b7cdaa9))
+* updates ([f345427](https://github.com/stairwaytowonderland/node-semantic-release/commit/f345427a61490e7b3d85a144ed142ef1d3d18e15))
+* updates ([d22a41b](https://github.com/stairwaytowonderland/node-semantic-release/commit/d22a41b85f9577beeccd5978758c24fc33daaa82))
+* updates ([15e6537](https://github.com/stairwaytowonderland/node-semantic-release/commit/15e653799f0970bf5853aa06517cb91501fb2c40))
+* updates ([56d06f4](https://github.com/stairwaytowonderland/node-semantic-release/commit/56d06f49063ff80c347a238778e72b6fdac0cbc7))
+* updates ([ded7f0d](https://github.com/stairwaytowonderland/node-semantic-release/commit/ded7f0db80facc240d092ee41616975ef69d5586))
+* updates ([36ef2e1](https://github.com/stairwaytowonderland/node-semantic-release/commit/36ef2e14fd6b4862332b1b396eee09f2d1e18d53))
+* updates ([2e3c150](https://github.com/stairwaytowonderland/node-semantic-release/commit/2e3c150efaeeb831c8ef240b9a49ca780a2538fd))
+* updates ([c1f6d92](https://github.com/stairwaytowonderland/node-semantic-release/commit/c1f6d92286015055403f238f28b2302bf057ebf6))
+
+## [1.182.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.181.0...v1.182.0) (2026-06-26)
+
+### ✨ Features
+
+* update releaserc template ([36aeb31](https://github.com/stairwaytowonderland/node-semantic-release/commit/36aeb31d69cb9c03675c42a963885919fcf30c47))
+
+## [1.181.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.180.0...v1.181.0) (2026-06-26)
+
+### ✨ Features
+
+* update ([7ea12e3](https://github.com/stairwaytowonderland/node-semantic-release/commit/7ea12e3548dabf5948891bb569d450c90d0067ee))
+
+## [1.180.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.179.0...v1.180.0) (2026-06-26)
+
+### ✨ Features
+
+* update ([23b5b2c](https://github.com/stairwaytowonderland/node-semantic-release/commit/23b5b2c66891ef3884227d09a0382544d68e0abe))
+* update ([be9863b](https://github.com/stairwaytowonderland/node-semantic-release/commit/be9863ba4ed217b7fc931875a660852167eb4246))
+
+## [1.179.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.178.0...v1.179.0) (2026-06-26)
+
+### ✨ Features
+
+* update ([3a5ef0d](https://github.com/stairwaytowonderland/node-semantic-release/commit/3a5ef0da078ec4cd7af9b7a6f117d268dd9fe6e0))
+
+## [1.178.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.177.0...v1.178.0) (2026-06-26)
+
+### ✨ Features
+
+* update ([b15f8d7](https://github.com/stairwaytowonderland/node-semantic-release/commit/b15f8d775870a877a3fcd1da8e5c60818897d159))
+
+## [1.177.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.176.0...v1.177.0) (2026-06-26)
+
+### ✨ Features
+
+* update ([fcd56f2](https://github.com/stairwaytowonderland/node-semantic-release/commit/fcd56f2922df19d6b0ddbf873ee472f5dc907315))
+
+## [1.176.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.175.0...v1.176.0) (2026-06-26)
+
+### ✨ Features
+
+* update ([a34cc85](https://github.com/stairwaytowonderland/node-semantic-release/commit/a34cc85874225110793761b39a91820920cadc7d))
+* update ([9ac94e2](https://github.com/stairwaytowonderland/node-semantic-release/commit/9ac94e2c678437de8be2c199e1c8a6895c862f2f))
+* update ([619b00a](https://github.com/stairwaytowonderland/node-semantic-release/commit/619b00acfeeb5eca45fdf8c767ff76858e897a73))
+
+## [1.175.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.174.0...v1.175.0) (2026-06-26)
+
+### ✨ Features
+
+* update action ([6efe919](https://github.com/stairwaytowonderland/node-semantic-release/commit/6efe9191fd93e33b9d3c50e3c64185e95cdc4b7a))
+
+### 🔄 CI/CD
+
+* **deps:** bump actions/checkout from 6 to 7 in the github-actions group across 1 directory ([#2](https://github.com/stairwaytowonderland/node-semantic-release/issues/2)) ([9eda099](https://github.com/stairwaytowonderland/node-semantic-release/commit/9eda0992b2d617abe6b33f1fd96823e739186c0e))
+
+### 🔧 Chores
+
+* update dependabot.yml ([55298ac](https://github.com/stairwaytowonderland/node-semantic-release/commit/55298ac2c91cc6ac075667ed4a8b71ba11f3abcc))
+
+## [1.174.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.173.0...v1.174.0) (2026-06-26)
+
+### ✨ Features
+
+* adding workflows ([6cd1999](https://github.com/stairwaytowonderland/node-semantic-release/commit/6cd1999ff33596005f0200b4db203f8acebb68a8))
+
+## [1.173.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.172.0...v1.173.0) (2026-06-26)
+
+### ✨ Features
+
+* update release workflow ([5a93118](https://github.com/stairwaytowonderland/node-semantic-release/commit/5a93118bce114d9210ab25cbea55278f1d1793eb))
+
+## [1.172.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.171.0...v1.172.0) (2026-06-26)
+
+### ✨ Features
+
+* update release workflow ([aa6a247](https://github.com/stairwaytowonderland/node-semantic-release/commit/aa6a247ea2d4143a3ea3813790ee30413af86796))
+* update release workflow ([7416b90](https://github.com/stairwaytowonderland/node-semantic-release/commit/7416b9016ff9c3b7bff5de4bb5ab180ed5cebef1))
+* update templates ([6ecdbf2](https://github.com/stairwaytowonderland/node-semantic-release/commit/6ecdbf29ec55a3a66ef8c05c06c9690b7d131e2e))
+
+### 📚 Documentation
+
+* update README ([fd628d9](https://github.com/stairwaytowonderland/node-semantic-release/commit/fd628d9b5db97999ba02809e8c454e7c83a0c4ee))
+
+### 🏗️ Build System
+
+* update package.json ([8f6556a](https://github.com/stairwaytowonderland/node-semantic-release/commit/8f6556aad7a65967703ad51aca4738d9156c59be))
+
 ## [1.171.0](https://github.com/stairwaytowonderland/node-semantic-release/compare/v1.170.0...v1.171.0) (2026-06-08)
 
 ### ✨ Features
